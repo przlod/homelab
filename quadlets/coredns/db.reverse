@@ -1,0 +1,19 @@
+$ORIGIN 72.168.192.in-addr.arpa.
+$TTL 300
+
+@ IN SOA wyse.lab.kubeadmin.pl. admin.lab.kubeadmin.pl. (
+    2026121201
+    3600
+    600
+    86400
+    300
+)
+
+@  IN NS  wyse.lab.kubeadmin.pl.
+
+1  IN PTR router.lab.kubeadmin.pl.
+2  IN PTR switch.lab.kubeadmin.pl.
+10 IN PTR wyse.lab.kubeadmin.pl.
+11 IN PTR opi5.lab.kubeadmin.pl.
+12 IN PTR opi-rv2.lab.kubeadmin.pl.
+13 IN PTR ryzen.lab.kubeadmin.pl.
